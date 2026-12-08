@@ -237,8 +237,4 @@ Canal para novedades y publicaciones del proyecto:
 
 https://whatsapp.com/channel/0029Vb9hDti0bIdec0f3l61M
 
-## Aviso final
-
-Este proyecto tiene fines educativos. Úsalo de forma responsable, con datos propios o autorizados y respetando los controles de seguridad del portal oficial.
-
 Hecho con 🖤 por Orion.
