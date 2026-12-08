@@ -1,41 +1,41 @@
 # CertSena by Orion
 
-Documentación del proyecto y guía de instalación para su uso **autorizado**.
+Herramienta de línea de comandos (CLI) en Python que consulta el portal público de certificados del SENA (`certificados.sena.edu.co`), resuelve el captcha SVG automáticamente, descarga los certificados en PDF y los envía a un chat de Telegram. Todo en memoria — no deja archivos en disco.
 
-> **Importante — privacidad y autorización:** los certificados de formación contienen datos personales. Utiliza únicamente documentos propios o aquellos para los que tengas autorización expresa. No uses este proyecto para enumerar documentos, consultar datos de terceros, evadir controles antiabuso ni distribuir certificados ajenos. Respeta los mecanismos de verificación del portal oficial del SENA.
+---
 
 ## Tabla de contenido
 
 - [Descripción](#descripción)
-- [Uso responsable](#uso-responsable)
 - [Requisitos](#requisitos)
-- [Preparación del entorno](#preparación-del-entorno)
+- [Instalación](#instalación)
+  - [Linux / macOS](#linux--macos)
+  - [Fedora](#fedora)
+  - [Debian / Ubuntu](#debian--ubuntu)
+  - [Termux (Android)](#termux-android)
+  - [Windows](#windows)
 - [Configuración de Telegram](#configuración-de-telegram)
-- [Ejecución](#ejecución)
-- [Seguridad](#seguridad)
+- [Cómo obtengo mi Chat ID](#cómo-obtengo-mi-chat-id)
+- [Uso](#uso)
+- [Flujo interno](#flujo-interno)
 - [Solución de problemas](#solución-de-problemas)
 - [Derechos reservados](#derechos-reservados)
 - [Canal de WhatsApp](#canal-de-whatsapp)
 
+---
+
 ## Descripción
 
-CertSena by Orion es un proyecto educativo en Python orientado al aprendizaje de:
+CertSena automatiza el flujo completo de consulta del portal público del SENA:
 
-- Solicitudes HTTP y manejo de sesiones.
-- Lectura de respuestas HTML.
-- Integración con la API de Telegram.
-- Manejo temporal de documentos en memoria.
+- Pide tipo de documento y los documentos a consultar.
+- Resuelve el captcha SVG de 5 caracteres sin intervención humana.
+- Consulta el certificado y extrae los links de descarga.
+- Descarga cada PDF en memoria (sin escribir a disco).
+- Envía cada PDF a un chat de Telegram vía bot.
+- Manda un CSV resumen al final y descarta todo.
 
-El portal oficial del SENA es el medio autorizado para consultar y descargar certificados. Este README no documenta técnicas para resolver o eludir captchas, automatizar consultas masivas de números de identificación ni extraer certificados de otras personas.
-
-## Uso responsable
-
-1. Consulta únicamente información propia o para la que tengas autorización verificable.
-2. Realiza las consultas mediante los mecanismos permitidos por el portal oficial.
-3. No intentes saltarte captchas, límites de uso ni controles de acceso.
-4. No envíes certificados a chats o personas que no estén autorizados para recibirlos.
-5. Si el portal no permite automatizar una operación, realiza el proceso manualmente desde el sitio oficial.
-
+---
 ## Requisitos
 
 - Python 3.9 o superior.
