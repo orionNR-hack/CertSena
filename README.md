@@ -182,26 +182,6 @@ python certsena.py
 
 La ejecución debe respetar los controles del portal oficial y limitarse a operaciones autorizadas. No introduzcas listas de documentos de terceros ni automatices la evasión de mecanismos de verificación.
 
-## Seguridad
-
-- Añade archivos con tokens y credenciales a `.gitignore`.
-- No guardes tokens directamente en el código fuente.
-- No registres números de identificación, certificados ni tokens en logs.
-- Limita el acceso al chat de Telegram de destino.
-- Elimina de forma segura los documentos temporales cuando ya no sean necesarios.
-- Si compartes el repositorio, utiliza datos ficticios en ejemplos y capturas.
-
-Ejemplo de `.gitignore`:
-
-```gitignore
-.venv/
-__pycache__/
-*.py[cod]
-.env
-certsena.json
-*.pdf
-*.csv
-```
 
 ## Solución de problemas
 
@@ -248,9 +228,7 @@ Este proyecto se proporciona "tal cual", sin garantías de ningún tipo.
 La redistribución, modificación o uso comercial debe contar con la
 autorización correspondiente del titular de los derechos.
 
-El usuario es responsable de cumplir la legislación aplicable,
-las condiciones del portal oficial del SENA y las normas sobre
-protección de datos personales.
+No me hago responsable por el mal uso que se le dé a esta herramienta.
 ```
 
 ## Canal de WhatsApp
